@@ -1,0 +1,91 @@
+{
+  "extensions": [
+    {
+      "id": "azure.ai.evaluations",
+      "namespace": "ai.eval",
+      "displayName": "Foundry evaluations (Beta)",
+      "description": "Define and run Foundry evaluations from your terminal. (Beta)",
+      "versions": [
+        {
+          "version": "1.1.0-evals2.1",
+          "requiredAzdVersion": ">=1.37.0",
+          "capabilities": [
+            "custom-commands",
+            "service-target-provider",
+            "metadata"
+          ],
+          "providers": [
+            {
+              "name": "azure.ai.eval",
+              "type": "service-target",
+              "description": "Deploys evaluation datasets, evaluators, and eval groups to Foundry"
+            }
+          ],
+          "usage": "azd ai eval <command> [options]",
+          "examples": [
+            {
+              "name": "init",
+              "description": "Scaffold evaluation config for an agent or completed conversations.",
+              "usage": "azd ai eval init"
+            },
+            {
+              "name": "run",
+              "description": "Start, list, and read the results of evaluation runs.",
+              "usage": "azd ai eval run <command>"
+            }
+          ],
+          "artifacts": {
+            "darwin/amd64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "31fa53adc52b06b64db81518acbefe424089f46d33cd6f83933e3f33adc31ebe"
+              },
+              "entryPoint": "azure-ai-evaluations-darwin-amd64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.1/azure-ai-evaluations-darwin-amd64.zip"
+            },
+            "darwin/arm64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "bc78169904d50bdc2c5cadd23df6ab23d078209cdbb9966b7c1dd947ae77bf39"
+              },
+              "entryPoint": "azure-ai-evaluations-darwin-arm64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.1/azure-ai-evaluations-darwin-arm64.zip"
+            },
+            "linux/amd64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "a099a1c394babfb44b7a6e1b6323e09be40a74dfb15c7e013f68810706032dc5"
+              },
+              "entryPoint": "azure-ai-evaluations-linux-amd64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.1/azure-ai-evaluations-linux-amd64.tar.gz"
+            },
+            "linux/arm64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "b639638a5b0906c62b5c7aa1754e3d8117c69c6434ad2600de7cdf407299265e"
+              },
+              "entryPoint": "azure-ai-evaluations-linux-arm64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.1/azure-ai-evaluations-linux-arm64.tar.gz"
+            },
+            "windows/amd64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "b3750c6da9dd3824a44fff8e24ab213c096745967a9f2bfba08e0ba5ad6df8ed"
+              },
+              "entryPoint": "azure-ai-evaluations-windows-amd64.exe",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.1/azure-ai-evaluations-windows-amd64.zip"
+            },
+            "windows/arm64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "30a315c94ee71f7d49910dd45c8bc77bde4418553ef1888f6fbb8966989e44ba"
+              },
+              "entryPoint": "azure-ai-evaluations-windows-arm64.exe",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.1/azure-ai-evaluations-windows-arm64.zip"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
