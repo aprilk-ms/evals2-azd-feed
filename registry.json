@@ -400,6 +400,85 @@
               "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.5/azure-ai-evaluations-windows-arm64.zip"
             }
           }
+        },
+        {
+          "version": "1.1.0-evals2.6",
+          "requiredAzdVersion": ">=1.37.0",
+          "capabilities": [
+            "custom-commands",
+            "service-target-provider",
+            "metadata"
+          ],
+          "providers": [
+            {
+              "name": "azure.ai.eval",
+              "type": "service-target",
+              "description": "Deploys evaluation datasets, evaluators, and eval groups to Foundry"
+            }
+          ],
+          "usage": "azd ai eval <command> [options]",
+          "examples": [
+            {
+              "name": "init",
+              "description": "Scaffold evaluation config for an agent or completed conversations.",
+              "usage": "azd ai eval init"
+            },
+            {
+              "name": "run",
+              "description": "Start, list, and read the results of evaluation runs.",
+              "usage": "azd ai eval run <command>"
+            }
+          ],
+          "artifacts": {
+            "darwin/amd64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "17c68463640b5676b65cc51a624a6c6889679ffc8de419784fb162218c8702ce"
+              },
+              "entryPoint": "azure-ai-evaluations-darwin-amd64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.6/azure-ai-evaluations-darwin-amd64.zip"
+            },
+            "darwin/arm64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "f04ef02490ba53a52f03e24c99798d8d60b1d939edfc1d038a4bab93577ea506"
+              },
+              "entryPoint": "azure-ai-evaluations-darwin-arm64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.6/azure-ai-evaluations-darwin-arm64.zip"
+            },
+            "linux/amd64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "36300133650f2890dded4afce4a9799d79a8b0f0fbf1d705f68fd03aacf65f6d"
+              },
+              "entryPoint": "azure-ai-evaluations-linux-amd64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.6/azure-ai-evaluations-linux-amd64.tar.gz"
+            },
+            "linux/arm64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "0258426ee67430a65d1ff5b6e2f53e32b298a5a3acdda62a4d7c3ee56b92f92f"
+              },
+              "entryPoint": "azure-ai-evaluations-linux-arm64",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.6/azure-ai-evaluations-linux-arm64.tar.gz"
+            },
+            "windows/amd64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "6d4b57103b0ee65746ad5e0a089d469b49e41bfa74147f44cb9a2f9f8b68e19a"
+              },
+              "entryPoint": "azure-ai-evaluations-windows-amd64.exe",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.6/azure-ai-evaluations-windows-amd64.zip"
+            },
+            "windows/arm64": {
+              "checksum": {
+                "algorithm": "sha256",
+                "value": "8bdb989f7ba10659889734e3fe925ea8eac6218a6b95ed0d4fc2811c03be29e0"
+              },
+              "entryPoint": "azure-ai-evaluations-windows-arm64.exe",
+              "url": "https://github.com/aprilk-ms/evals2-azd-feed/releases/download/azd-ext-azure-ai-evaluations_1.1.0-evals2.6/azure-ai-evaluations-windows-arm64.zip"
+            }
+          }
         }
       ]
     }
