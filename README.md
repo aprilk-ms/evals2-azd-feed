@@ -56,6 +56,7 @@ published version.
 
 | Version | Built from | Notes |
 | --- | --- | --- |
+| [`1.1.0-evals2.3`](https://github.com/aprilk-ms/evals2-azd-feed/releases/tag/azd-ext-azure-ai-evaluations_1.1.0-evals2.3) | `coreai/azure-dev-evals@fa9723c` (`aprilk/cli-gaps`, pull request 6 on top of 5, unmerged) | Adds `run show`, `run output list/download`, `run upload`, `run wait`, `run start --timeout`, prompt-agent targets, `evaluator upload` and richer `evaluator test` output (`--verbose`) |
 | [`1.1.0-evals2.2`](https://github.com/aprilk-ms/evals2-azd-feed/releases/tag/azd-ext-azure-ai-evaluations_1.1.0-evals2.2) | `coreai/azure-dev-evals@be024d0` (`aprilk/e2e-commands`, pull request 5, unmerged) | Adds `dataset publish` and `run start` on a `type: tasks` dataset against a hosted agent (set `target.version`) |
 | [`1.1.0-evals2.1`](https://github.com/aprilk-ms/evals2-azd-feed/releases/tag/azd-ext-azure-ai-evaluations_1.1.0-evals2.1) | `coreai/azure-dev-evals@eb0ef7a` (`aprilk/use-case-support`) | First Evals 2.0 build |
 
